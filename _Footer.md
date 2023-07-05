@@ -1,0 +1,1 @@
+<img src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/5f526997-1282-49ab-a5c5-164f4bd4c81c" width="300">
