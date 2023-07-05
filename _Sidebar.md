@@ -8,7 +8,7 @@
 
 # Updating the Website 
 * ## Creating an Event
-* ## Creating an Exhibit
+* ## [Creating an Exhibit](https://github.com/cmiya/spokenweb-ualberta/wiki/Create-a-New-Exhibit)
 
 # Additional Resources
 * ## Minimal Computing
