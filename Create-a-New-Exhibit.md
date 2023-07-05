@@ -27,7 +27,7 @@
 
 <img width="703" alt="Exhibit-4" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/9a112ed0-d298-447b-87cb-9afb0d67d1d0">
 
-## 6. Citing Images
+## 6. Cite Images
 - Add the full image citation under Footnotes (see below).
 - Image citations are added underneath Notes heading, but before the footnotes begin.
 - Do not format figure citations like footnotes (i.e. with square brackets), simply type out in full.
