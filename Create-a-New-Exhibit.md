@@ -4,7 +4,7 @@
 
 ## 4. Add Audio Files
 - To generate the objects pages, the SpokenWeb collections metadata is scraped from Aviary and stored as a .csv file (“data.csv”) located in the “_data” folder.
-- Every audio file has a unique identifier, stored in the “Aviary ID” column of the “data.csv” file. For example, the file “Michael Ondaatje, Stephen Scobie, Doug Barbour, and Bert Almon at University of Alberta, 1971” has an Aviary ID of 59207.
+- Every audio file has a unique identifier, which is listed in the “Aviary ID” column of the “data.csv” file. For example, the file “Michael Ondaatje, Stephen Scobie, Doug Barbour, and Bert Almon at University of Alberta, 1971” has an Aviary ID of 59207.
 - Under “featured objects” in the exhibit metadata, add the Aviary ID numbers of the audio files that you would like to include in the exhibit collection.
 - Use one ID per line, with a single dash (see example).
 <img width="476" alt="Exhibit-1" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/0870d086-622f-4f6d-91a0-602cd21b2611">
