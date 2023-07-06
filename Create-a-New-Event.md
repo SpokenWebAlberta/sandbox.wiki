@@ -13,7 +13,8 @@
 ## 3. Update Metadata
 **Check Layout is “event”**
 
-<img width="150" alt="Event-3" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/33293e0f-655c-49c6-a736-e7d9d9045989">
+<img width="498" alt="Event-8" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/06f01f61-7fd7-4e1b-93d5-64ad40a2ccf0">
+
 
 
 **Update Metadata Categories**
