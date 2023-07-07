@@ -1,4 +1,4 @@
-# Navigating the Site
+# Anatomy of a Jekyll Site
 * ## YAML
 * ## Layouts
 * ## CSS Styling
