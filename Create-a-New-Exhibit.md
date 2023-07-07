@@ -11,6 +11,9 @@
 - In the upper-right corner, click the pencil icon to edit file.
 - Paste template code.
 
+<img width="252" alt="Event-9" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/884902fb-e337-46cc-9292-6421598c0c8d">
+
+
 ## 4. Update Metadata
 
 **Check Layout is “exhibit”**
