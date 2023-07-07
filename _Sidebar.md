@@ -11,5 +11,5 @@
 * ## [Creating an Exhibit](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Exhibit)
 
 # Additional Resources
-* ## [Tech Guides](https://github.com/SpokenWebAlberta/sandbox/wiki/Additional-Resources)
+* ## [Tech Guides](https://github.com/SpokenWebAlberta/sandbox/wiki/Tech-Guides)
 * ## Minimal Computing Scholarship
