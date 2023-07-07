@@ -99,3 +99,9 @@
 <img width="367" alt="Exhibit-7" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/7ff4e71d-e3c8-4b89-a1f6-d66b9d01db1e">
 
 *NOTE: The full citation should be written in MLA format.
+
+## 8. Add Exhibit to Main Menu
+- In the main directory, navigate to the '_config.yml' YAML file.
+- Under 'SITE MENU SETTINGS' scroll to 'menu' > 'label: 'Featured Exhibits'
+- Under 'sub' add a new 'label' and 'link' for the exhibit.
+
