@@ -1,6 +1,6 @@
 # Anatomy of a Jekyll Site
 * ## [YAML](https://github.com/SpokenWebAlberta/sandbox/wiki/YAML)
-* ## Layouts
+* ## [Layouts](https://github.com/SpokenWebAlberta/sandbox/wiki/Layouts)
 * ## CSS Styling
 * ## Images
 * ## Exhibits
