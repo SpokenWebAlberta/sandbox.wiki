@@ -7,8 +7,8 @@
 * ## Events
 
 # Updating the Website 
-* ## [Creating an Event](https://github.com/cmiya/spokenweb-ualberta/wiki/Create-a-New-Event)
-* ## [Creating an Exhibit](https://github.com/cmiya/spokenweb-ualberta/wiki/Create-a-New-Exhibit)
+* ## [Creating an Event](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Event)
+* ## [Creating an Exhibit](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Exhibit)
 
 # Additional Resources
 * ## Minimal Computing
