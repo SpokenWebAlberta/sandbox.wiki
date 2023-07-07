@@ -12,4 +12,4 @@
 
 # Additional Resources
 * ## [Tech Guides](https://github.com/SpokenWebAlberta/sandbox/wiki/Tech-Guides)
-* ## Minimal Computing Scholarship
+* ## [Minimal Computing](https://github.com/SpokenWebAlberta/sandbox/wiki/Minimal-Computing)
