@@ -1,11 +1,23 @@
 ## 1. Create a Copy of Exhibit-Template
-## 2. Check Layout is “exhibit”
+- Navigate to the 'exhibits' subdirectory.
+- Open the 'exhibit-template.md' file.
+- On the top right panel, click 'copy' to copy the raw file.
+
+## 2. Create a New File
+- On the top-right panel, click 'Add file' > 'Create new file'.
+- Give the file a new title. *Note: As with all Markdown pages, the file must end in .md (eg. Celebrations.md)
+
+## 3. Paste Code
+- In the upper-right corner, click the pencil icon to edit file.
+- Paste template code.
+
+## 4. Update Metadata
+
+**Check Layout is “exhibit”**
 
 <img width="303" alt="Exhibit-9" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/d94cd926-04cd-4ab8-b092-d935863d4e73">
 
-
-## 3. Update Metadata
-**Update the following fields**
+**Update Metadata Fields**
 - subtitle
 - author
 - publish_data
@@ -13,7 +25,7 @@
 - featured_image
 - description
 
-## 4. Add Audio Files
+## 5. Add Audio Files
 **Locate Aviary ID**
 - To generate the objects pages, the SpokenWeb collections metadata is scraped from Aviary.
 - The spreadsheet is stored as a .csv file (“data.csv”) located in the “_data” subdirectory.
@@ -26,38 +38,42 @@
 
 
 **Add Object IDs to Metadata**
-- Under “featured objects” in the exhibit metadata, add the Aviary ID numbers of the audio files that you would like to include in the exhibit collection.
+- Under 'featured_objects' in the exhibit metadata, add the Aviary ID numbers of the audio files that you would like to include in the exhibit collection.
 - Use one ID per line, with a single dash (see example).
 <img width="476" alt="Exhibit-1" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/0870d086-622f-4f6d-91a0-602cd21b2611">
 
 
-## 5. Add Images
+## 6. Add Images
 
 <img width="548" alt="Exhibit-8" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/f31da2ff-7c61-4a71-9ea3-f88ee196a36c">
 
-**Add Images With HTML**
-- Images are added in Markdown using HTML.
-- After you have uploaded the image to the “img” folder, add the file path.
+**Upload Images**
+- Upload images to the 'img' subdirectory *Note: make sure image titles have NO spaces
+
+**Set Featured Image**
+- In the Markdown header, add the filename to the 'featured_image' metadata field
+
+**Add Images to Exhibit Page**
+- Images are added to Markdown pages using HTML.
+- Use the following syntax:
 
 <img width="697" alt="Exhibit-2" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/d6677043-5813-4422-8cbe-31191c5d657d">
 
 **Image Formatting**
-- The “div class” determines how the image is formatted in css
-- Use “figure” to center the image and “figure left” or “figure right” to place the image accordingly.
+- The div class determines how the image is formatted in css.
+- Use 'figure' to center the image and 'figure left' or 'figure right' to place the image accordingly.
 
 <img width="706" alt="Exhibit-3" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/29b3996b-9f15-45df-95e2-6eff5ff25c06">
 
 **Image Captions**
-- The “figcaption” describes the image.
-- Label captions as “Fig. 1” or “Fig. 2,” according to the order that they appear in the exhibit.
+- The 'figcaption' describes the image.
+- Number captions 'Fig. 1', 'Fig. 2', etc. according to the order that they appear in the exhibit.
 
 <img width="703" alt="Exhibit-4" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/9a112ed0-d298-447b-87cb-9afb0d67d1d0">
 
-## 6. Cite Images
-- Add the full image citation under Footnotes (see below).
-- Image citations are added underneath Notes heading, but before the footnotes begin.
-- Do not format figure citations like footnotes (i.e. with square brackets), simply type out in full.
-- Titles are italicized.
+**Image Citations**
+- Add the full image reference (in MLA style) to the bottom of the pages, directly below the Notes heading but before the footnotes begin (see example below).
+- Do not use footnote syntax (i.e. hat symbol and colon), simply type out in full.
 
 ## 7. Add Footnotes
 **Footnote Placement**
