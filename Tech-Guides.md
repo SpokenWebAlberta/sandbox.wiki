@@ -7,6 +7,7 @@
 
 ## Markdown/Kramdown
 - [Markdown Guide](https://www.markdownguide.org/)
+- [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
 - [Programming Historian Markdown Tutorial](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown)
 - [Kramdown Guide](https://kramdown.gettalong.org/quickref.html)
 
