@@ -3,8 +3,7 @@
 * ## [Layouts](https://github.com/SpokenWebAlberta/sandbox/wiki/Layouts)
 * ## [SCSS Styling](https://github.com/SpokenWebAlberta/sandbox/wiki/CSS-Styling)
 * ## [Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Images)
-* ## Exhibits
-* ## Events
+* ## Exhibits and Events
 
 # Updating the Website 
 * ## [Creating an Event](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Event)
