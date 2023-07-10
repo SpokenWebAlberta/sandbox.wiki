@@ -2,16 +2,22 @@
 - Navigate to the 'exhibits' subdirectory.
 - Open the 'exhibit-template.md' file.
 - On the top right panel, click 'copy' to copy the raw file.
+<img width="250" alt="event-10" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/5838961f-70b0-42b1-b2ec-3fa934ee3ed5">
+
 
 ## 2. Create a New File
 - On the top-right panel, click 'Add file' > 'Create new file'.
+<img width="250" alt="event-11" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/b6625f2a-7623-456c-8015-2ecec6add5c3">
+
+
 - Give the file a new title. *Note: As with all Markdown pages, the file must end in .md (eg. Celebrations.md)
 
 ## 3. Paste Code
 - In the upper-right corner, click the pencil icon to edit file.
-- Paste template code.
 
 <img width="252" alt="Event-9" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/884902fb-e337-46cc-9292-6421598c0c8d">
+
+- Paste template code.
 
 
 ## 4. Update Metadata
@@ -54,49 +60,75 @@
 - Upload images to the 'img' subdirectory *Note: make sure image titles have NO spaces
 
 **Set Featured Image**
-- In the Markdown header, add the filename to the 'featured_image' metadata field
+- On the exhibit page, add the image filename to the 'featured_image' metadata category.
+- **eg.**
+ ```featured_image: /img/Symposium-Logo-Black-nobg.png```
 
 **Add Images to Exhibit Page**
 - Images are added to Markdown pages using HTML.
 - Use the following syntax:
+- **e.g.**
+```
+<div class = "figure">
+  <img src="{{ '/img/pappesBalan.jpg' | absolute_url }}"/>
+  <figcaption>Fig. 2. RTV Producer Ken Pappes and Host Jars Balan, 198-.</figcaption>
+</div>
+```
 
-<img width="697" alt="Exhibit-2" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/d6677043-5813-4422-8cbe-31191c5d657d">
 
 **Image Formatting**
 - The div class determines how the image is formatted in css.
-- Use 'figure' to center the image and 'figure left' or 'figure right' to place the image accordingly.
-
-<img width="706" alt="Exhibit-3" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/29b3996b-9f15-45df-95e2-6eff5ff25c06">
+- Use 'figure' to center the image and 'figure left' or 'figure right' to place the image accordingly with wrap-around text.
+- **e.g.**
+```
+<div class = "figure left">
+```
 
 **Image Captions**
 - The 'figcaption' describes the image.
 - Number captions 'Fig. 1', 'Fig. 2', etc. according to the order that they appear in the exhibit.
-
-<img width="703" alt="Exhibit-4" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/9a112ed0-d298-447b-87cb-9afb0d67d1d0">
+- **e.g.**
+```
+<figcaption>Fig. 2. RTV Producer Ken Pappes and Host Jars Balan, 198-.</figcaption>
+```
 
 **Image Citations**
 - Add the full image reference (in MLA style) to the bottom of the pages, directly below the Notes heading but before the footnotes begin (see example below).
 - Do not use footnote syntax (i.e. hat symbol and colon), simply type out in full.
+- **e.g.**
+```
+Fig. 2. Photograph of RTV Producer Ken Pappes and Host Jars Balan. 198-. Courtesy of Terri Wynnyk, from her personal collection.
+```
 
 ## 7. Add Footnotes
 **Footnote Placement**
 - In Markdown, footnotes can be added to pages using the following syntax.
 - At the bottom of the page, insert three dashes.
 - Then add the heading ## Notes.
+- **e.g.**
+```
+---
 
-<img width="580" alt="Exhibit-5" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/eb8c53ee-e642-4926-a65f-14172303d192">
+### Notes
+```
+
 
 **In-Text Footnote**
-- In-text citations are inserted using square brackets and a hat symbol, followed by the footnote number (e.g. [^1]).
+- In-text citations are inserted using square brackets and a hat symbol, followed by the footnote number.
 - Clicking on the footnote will open a link to the reference at the bottom of the page.
+- **e.g.**
+```
+The Edmonton Journal, quoting Onufrijchuk, likened the series to “Sesame Street for adults.”[^4]
+```
 
-<img width="486" alt="Exhibit-6" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/f21b9c10-1a52-429b-8ea5-882a189486fa">
 
 **Citation**
 - Under ### Notes, add the corresponding footnote number in brackets, plus a colon.
 - After the colon, insert the citation.
-
-<img width="367" alt="Exhibit-7" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/7ff4e71d-e3c8-4b89-a1f6-d66b9d01db1e">
+- **e.g.**
+```
+[^4]: Kostash, Myrna. “Book View.” <i>The Edmonton Journal</i>, 17 Jan. 1981, p. H4.
+```
 
 *NOTE: The full citation should be written in MLA format.
 
@@ -104,4 +136,7 @@
 - In the main directory, navigate to the '_config.yml' YAML file.
 - Under 'SITE MENU SETTINGS' scroll to 'menu' > 'label: 'Featured Exhibits'
 - Under 'sub' add a new 'label' and 'link' for the exhibit.
+<img width="400" alt="exhibit-12" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/626918d2-3d9c-4175-b98e-239fc43b3c9b">
+
+
 
