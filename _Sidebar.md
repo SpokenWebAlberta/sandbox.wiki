@@ -2,7 +2,7 @@
 * ## [YAML](https://github.com/SpokenWebAlberta/sandbox/wiki/YAML)
 * ## [Layouts](https://github.com/SpokenWebAlberta/sandbox/wiki/Layouts)
 * ## [SCSS Styling](https://github.com/SpokenWebAlberta/sandbox/wiki/CSS-Styling)
-* ## Images
+* ## [Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Images)
 * ## Exhibits
 * ## Events
 
