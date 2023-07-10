@@ -9,6 +9,8 @@
 
 <img width="603" alt="nav-2" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/2d5ec972-2541-4ebe-89a9-47f9d5753648">
 
+## YAML Components
+
 ### MAIN SETTINGS
 - URL/Base URL
 - Header/Footer info: title, logo, copyright
