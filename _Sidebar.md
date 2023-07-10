@@ -2,8 +2,8 @@
 * ## [YAML](https://github.com/SpokenWebAlberta/sandbox/wiki/YAML)
 * ## [Layouts](https://github.com/SpokenWebAlberta/sandbox/wiki/Layouts)
 * ## [SCSS Styling](https://github.com/SpokenWebAlberta/sandbox/wiki/CSS-Styling)
-* ## [Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Images)
 * ## [Markdown Pages](https://github.com/SpokenWebAlberta/sandbox/wiki/Markdown-Pages)
+* ## [Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Images)
 
 # Updating the Website 
 * ## [Creating an Event](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Event)
