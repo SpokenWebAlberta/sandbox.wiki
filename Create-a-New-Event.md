@@ -46,7 +46,7 @@
 - Drag and drop image files into the folder.
 *Note: make sure image titles have NO spaces.
 - On the event page, add the image filename to the 'featured_image' metadata category.
-- **eg.**
+- **e.g.**
 ```featured_image: /img/Symposium-Logo-Black-nobg.png```
 
 
@@ -54,7 +54,7 @@
 - In Markdown, buttons are added using a class and CSS styling.
 - Use the following syntax (below) to create a registration button.
 - In the brackets, replace 'https://examplelink.com' with your own link.
-- **eg.**
+- **e.g.**
 ```[Register](https://examplelink.com){: .btn2}```
 
 
