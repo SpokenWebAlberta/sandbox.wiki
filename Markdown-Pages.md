@@ -1,9 +1,9 @@
 ## Located:
 
-- Exhibits and Events each have their own subfolder in the main directory
+- Exhibits and Events each have their own subfolder in the main directory.
 <img width="175" alt="pages-2" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/b296ccaa-4936-475b-bca8-be4f5a1a60a2">
 
-- All other pages are in the 'pages' subfolder
+- All other pages are in the 'pages' subfolder.
 <img width="150" alt="pages-1" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/48a42b9c-2d80-4c30-9a7f-0523d5e6fac1">
 
 ## Markdown
