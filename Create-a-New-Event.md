@@ -41,10 +41,13 @@
 - featured_image
 
 ## 5. Add Images
+### Upload Images
 - In the main directory, navigate to the 'img' subfolder.
 - Click 'add File' > 'Upload files.'
 - Drag and drop image files into the folder.
-*Note: make sure image titles have NO spaces.
+<br>**Note: make sure image titles have NO spaces.**
+
+### Update Featured Image
 - On the event page, add the image filename to the 'featured_image' metadata category.
 - **e.g.**
 ```featured_image: /img/Symposium-Logo-Black-nobg.png```
