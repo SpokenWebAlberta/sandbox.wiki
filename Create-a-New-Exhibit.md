@@ -75,7 +75,6 @@
 </div>
 ```
 
-
 **Image Formatting**
 - The div class determines how the image is formatted in css.
 - Use 'figure' to center the image and 'figure left' or 'figure right' to place the image accordingly with wrap-around text.
@@ -132,7 +131,10 @@ The Edmonton Journal, quoting Onufrijchuk, likened the series to “Sesame Stree
 
 *NOTE: The full citation should be written in MLA format.
 
-## 8. Add Exhibit to Main Menu
+## 8. Save Changes
+- See: [Saving Changes](https://github.com/SpokenWebAlberta/sandbox/wiki/Saving-Changes)
+
+## 9. Add Exhibit to Main Menu
 - In the main directory, navigate to the '_config.yml' YAML file.
 - Under 'SITE MENU SETTINGS' scroll to 'menu' > 'label: 'Featured Exhibits'
 - Under 'sub' add a new 'label' and 'link' for the exhibit.
