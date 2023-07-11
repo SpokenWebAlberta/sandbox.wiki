@@ -12,6 +12,16 @@
 ```
 
 ## Formatting Images
+
+### Size
 - Set image size using 'width' or 'length' properties
-- **e.g. width="600"**
-- *Note: Setting both width and length can distort image; set width only to retain the original image ratio.
+- **e.g.**
+```
+width="600"
+```
+**Note: Setting both width and length can distort image; set width only to retain the original image ratio.**
+
+### Position
+
+
+### Captions
