@@ -52,6 +52,17 @@
 - **e.g.**
 ```featured_image: /img/Symposium-Logo-Black-nobg.png```
 
+### Add Images to Event Page
+- Images are added to Markdown pages using HTML.
+- Use the following syntax:
+- **e.g.**
+```
+<div class = "figure">
+  <img src="{{ '/img/Kit-Dobson.jpeg' | absolute_url }}" width="600" />
+</div>
+```
+
+
 
 ## 6. Add Registration Button
 - In Markdown, buttons are added using a class and CSS styling.
