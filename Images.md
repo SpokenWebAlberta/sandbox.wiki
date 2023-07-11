@@ -12,16 +12,4 @@
 ```
 
 ## Formatting Images
-
-### Size
-- Set image size using 'width' or 'length' properties
-- **e.g.**
-```
-width="600"
-```
-**Note: Setting both width and length can distort image; set width only to retain the original image ratio.**
-
-### Position
-
-
-### Captions
+- To learn more, see instructions on [Formatting Images](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Exhibit#image-formatting).
