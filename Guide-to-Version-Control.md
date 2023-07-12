@@ -1,7 +1,7 @@
 # Guide to Version Control
 
 ## What is Branching?
-- In GitHub, you can save different versions of a project.
+- In GitHub, you can save different versions of a project known as 'version control.'
 - The **'Main Branch'** is the default version, similar to the trunk of a tree.
 - The website is deployed from 'Main Branch.'
 - Users can create multiple versions or 'branches' of a project.
