@@ -10,6 +10,10 @@
 * ## [Creating an Exhibit](https://github.com/SpokenWebAlberta/sandbox/wiki/Create-a-New-Exhibit)
 * ## [Saving Changes](https://github.com/SpokenWebAlberta/sandbox/wiki/Saving-Changes)
 
+# Version Control
+* ## [Quick Guide](https://github.com/SpokenWebAlberta/sandbox/wiki/Guide-to-Version-Control)
+* ## Creating, Merging, and Deleting Branches
+
 # Additional Resources
 * ## [Tech Guides](https://github.com/SpokenWebAlberta/sandbox/wiki/Tech-Guides)
 * ## [Minimal Computing](https://github.com/SpokenWebAlberta/sandbox/wiki/Minimal-Computing)
