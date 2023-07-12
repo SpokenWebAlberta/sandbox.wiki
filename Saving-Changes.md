@@ -8,9 +8,13 @@
 <img width="501" alt="event-14" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/e2286495-ef22-488a-9bec-eb68cd7ea86e">
 
 ## 3. Commit Directly vs. Branching
-- If you are satisfied with your changes and would like to publish your page on the website, select 'Commit directly to the main branch.'
-- OR select 'Create a new branch' to save changes and continue editing (see Branching).
+- If you are satisfied with your changes and would like to publish your page on the website, select **'Commit directly to the main branch.'**
+- OR select **'Create a new branch'** to save changes and continue editing.
 <img width="438" alt="event-16" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/d7ac41c4-d612-438b-97af-5e39a4664251">
+
+### For instructions on 'Branching,' see:
+- [Guide to Version Control](https://github.com/SpokenWebAlberta/sandbox/wiki/Guide-to-Version-Control) and
+- Creating, Merging, and Deleting Branches
 
 ## 4. Commit Changes
 - Then click 'Commit.'
