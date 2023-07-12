@@ -11,8 +11,8 @@
 - Written in html
 
 ## Liquid
-- Liquid is a templating language used to combine different components into a single page
-- e.g. the default page includes both 'header' and 'footer'
+- Liquid is a templating language used to combine different components into a single page.
+- e.g. the default page includes both 'header' and 'footer'.
 
 **Syntax:** curly brackets + percentage + 'includes' + .html file
 - {% includes filename.html  %}
@@ -20,8 +20,8 @@
 <img width="800" alt="layouts-2" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/51de06c7-f987-40f1-911a-fbe9fb361914">
 
 ## Markdown
-- Layouts are combined with Markdown pages (.md files)
-- This is where the page content will appear
+- Layouts are combined with Markdown pages (.md files).
+- This is where the page content will appear.
 
 **Syntax:**
 - {{content}}
