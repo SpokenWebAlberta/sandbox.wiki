@@ -1,19 +1,19 @@
 ## 1. Create copy of Event-Template
-- Navigate to the 'events' subdirectory.
-- Open the 'event-template.md' file.
-- On the top right panel, click 'copy' to copy the raw file.
+- Navigate to the '**events**' subdirectory.
+- Open the '**event-template.md**' file.
+- On the top right panel, click '**copy**' to copy the raw file.
 
 <img width="250" alt="event-10" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/cc74e372-37e5-4395-890f-035309ebbb81">
 
 
 ## 2. Create a New File
-- Navigate back to the 'events' subdirectory.
-- On the top-right panel, click 'Add file' > 'Create new file'.
+- Navigate back to the '**events**' subdirectory.
+- On the top-right panel, click '**Add file**' > '**Create new file**'.
 <img width="250" alt="event-11" src="https://github.com/SpokenWebAlberta/sandbox/assets/13421476/376f69e7-bfc1-44c7-8c28-36c5ec7bdb56">
 
 
 - Give the file a new title.
- *Note: Must end in .md (eg. Symposium.md)
+<br>**Note: Must end in .md (eg. Symposium.md)**
 
 <img width="500" alt="Event-4" src="https://github.com/cmiya/spokenweb-ualberta/assets/13421476/f957d690-0751-4b0f-a494-b7aa0d341419">
 
@@ -42,13 +42,13 @@
 
 ## 5. Add Images
 ### Upload Images
-- In the main directory, navigate to the 'img' subfolder.
-- Click 'add File' > 'Upload files.'
+- In the main directory, navigate to the '**img**' subfolder.
+- Click '**add File**' > '**Upload files**.'
 - Drag and drop image files into the folder.
 <br>**Note: make sure image titles have NO spaces.**
 
 ### Update Featured Image
-- On the event page, add the image filename to the 'featured_image' metadata category.
+- On the event page, add the image filename to the '**featured_image**' metadata category.
 - **e.g.**
 ```featured_image: /img/Symposium-Logo-Black-nobg.png```
 
