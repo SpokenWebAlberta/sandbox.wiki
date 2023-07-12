@@ -5,9 +5,8 @@
 
 ## Cascading Style Sheets (CSS)
 - The html is formatted using style sheets
-- Style properties (e.g. font-size, colour) are applied to different elements using attributes like p, h1, h2, and "classes"
-- The style sheets also determine the visual layout and organization of page (e.g. column or row)
-- You can create responsive (mobile-friendly) pages using the [@media](https://www.w3schools.com/cssref/css3_pr_mediaquery.php) rule
+- Style **properties** (e.g. font-size, colour) are applied to different **elements** using **attributes** like p, h1, h2, and **classes**.
+- CSS rules are also used to determine the visual layout and organization of page.
 - See: [W3 Schools Guide to CSS](https://www.w3schools.com/cssref/index.php)
 
 ## SCSS vs CSS
